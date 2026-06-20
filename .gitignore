@@ -1,0 +1,14 @@
+﻿pycache/
+*.pyc
+venv/
+.venv/
+env/
+*.egg-info/
+.pytest_cache/
+.vscode/
+*.log
+vm_jeu.qcow2
+*.img
+*.iso
+qemu-11.0.1.tar.xz
+*.txt
